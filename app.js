@@ -2,7 +2,7 @@ var KEYS=["days-30","days-60","days-90"];
 var P={
 "days-30":{days:"Days 1–30",name:"Listen and learn",value:["Better together.","I listen and build relationships across Businesses, Functions and Process Excellence before changing anything."],
  stats:[[10,0,"<","%","delayed responses, down from 70% (CGC portal)"],[94,0,"","%","service request SLA, up from 88%, ~75,000 a month (RHB)"],[98,0,"","%","less time to prepare reports: 5 days to ~5 minutes (CGC)"]],
- dos:["Meet Global Process Owners, Process Excellence, Domain Owners and COO leaders","Understand the current taxonomy, standards, roles and tooling, including ARIS","Baseline adoption, risks and dependencies"],
+ dos:["Meet Global Process Owners, Process Element Owners, Domain Owners, Product Owners & Champions","Understand the current taxonomy, standards, roles and tooling, including ARIS","Baseline adoption, risks and dependencies"],
  pairs:[["Partner with Process Excellence, Global Process Owners and key stakeholders","CGC: mapped end-to-end processes in the guarantee system with business and technology owners. RHB: coached senior leaders on the CX 5-Year Roadmap."],
         ["Define and maintain taxonomy, standards and design principles","ARIS is new to me and I would learn it quickly. I have built the equivalent: a standard work repository at ZALORA and a central KPI data layer at CGC."]]},
 "days-60":{days:"Days 31–60",name:"Design and align",value:["Do the right thing.","Clear ownership and controls are built in from the start, so accountability is never an afterthought."],
